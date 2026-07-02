@@ -1,0 +1,17 @@
+com\mycompany\groupproject\controller\GoogleLoginServlet.class
+com\mycompany\groupproject\dao\UserDAO.class
+com\mycompany\groupproject\model\User.class
+com\mycompany\groupproject\model\Supplier.class
+com\mycompany\groupproject\util\JpaUtil.class
+com\mycompany\groupproject\util\GoogleLoginUtil.class
+com\mycompany\groupproject\controller\SupplierServlet.class
+com\mycompany\groupproject\filter\AuthFilter.class
+com\mycompany\groupproject\JakartaRestConfiguration.class
+com\mycompany\groupproject\listener\AppStartupListener.class
+com\mycompany\groupproject\resources\JakartaEE10Resource.class
+com\mycompany\groupproject\controller\LogoutServlet.class
+com\mycompany\groupproject\controller\ProductServlet.class
+com\mycompany\groupproject\dao\SupplierDAO.class
+com\mycompany\groupproject\controller\LoginServlet.class
+com\mycompany\groupproject\dao\ProductDAO.class
+com\mycompany\groupproject\model\Product.class

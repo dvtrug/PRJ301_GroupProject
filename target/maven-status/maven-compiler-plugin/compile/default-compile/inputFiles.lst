@@ -1,0 +1,17 @@
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\controller\ProductServlet.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\listener\AppStartupListener.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\resources\JakartaEE10Resource.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\JakartaRestConfiguration.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\model\Product.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\dao\UserDAO.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\controller\LoginServlet.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\controller\GoogleLoginServlet.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\controller\SupplierServlet.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\util\GoogleLoginUtil.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\model\User.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\util\JpaUtil.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\dao\SupplierDAO.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\model\Supplier.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\dao\ProductDAO.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\controller\LogoutServlet.java
+E:\NetBeansProject\GroupProject\src\main\java\com\mycompany\groupproject\filter\AuthFilter.java
